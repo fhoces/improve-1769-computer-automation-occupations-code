@@ -1,0 +1,95 @@
+result	check	ours	expected
+passed	clean: T2/T4 hours 1980 by occupation equal the design	1.945997e+10	1.945997e+10
+passed	clean: T2/T4 hours 2013 by occupation equal the design	4.506765e+10	4.506765e+10
+passed	clean: C2 unbalanced occupation left out	60	60
+passed	clean: T5 growth equals the design	2.026581	2.026581
+passed	clean: T3 computer use equals the footnote-31 design	0.400825	0.400825
+passed	clean: T1 column 1 coefficient equals our own WLS on the design	-0.341685	-0.341685
+passed	clean: T1 column 1 contribution	-0.141216	-0.141216
+passed	clean: T1 column 1 N	59	59
+passed	clean: T1 column 2 coefficient equals our own WLS on the design	3.411120	3.411120
+passed	clean: T1 column 2 contribution	1.429063	1.429063
+passed	clean: T1 column 2 N	55	55
+passed	clean: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.4111 (0.3520)	3.0
+FAILED	planted T4: T2/T4 hours 1980 by occupation equal the design	3.891994e+10	1.945997e+10
+FAILED	planted T4: T2/T4 hours 2013 by occupation equal the design	9.013530e+10	4.506765e+10
+passed	planted T4: C2 unbalanced occupation left out	60	60
+passed	planted T4: T5 growth equals the design	2.026581	2.026581
+passed	planted T4: T3 computer use equals the footnote-31 design	0.400825	0.400825
+passed	planted T4: T1 column 1 coefficient equals our own WLS on the design	-0.341685	-0.341685
+passed	planted T4: T1 column 1 contribution	-0.141216	-0.141216
+passed	planted T4: T1 column 1 N	59	59
+passed	planted T4: T1 column 2 coefficient equals our own WLS on the design	3.411120	3.411120
+passed	planted T4: T1 column 2 contribution	1.429063	1.429063
+passed	planted T4: T1 column 2 N	55	55
+passed	planted T4: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.4111 (0.3520)	3.0
+FAILED	planted T4b: T2/T4 hours 1980 by occupation equal the design	3.891994e+10	1.945997e+10
+FAILED	planted T4b: T2/T4 hours 2013 by occupation equal the design	9.013530e+10	4.506765e+10
+passed	planted T4b: C2 unbalanced occupation left out	60	60
+passed	planted T4b: T5 growth equals the design	2.026581	2.026581
+passed	planted T4b: T3 computer use equals the footnote-31 design	0.400825	0.400825
+passed	planted T4b: T1 column 1 coefficient equals our own WLS on the design	-0.341685	-0.341685
+passed	planted T4b: T1 column 1 contribution	-0.141216	-0.141216
+passed	planted T4b: T1 column 1 N	59	59
+passed	planted T4b: T1 column 2 coefficient equals our own WLS on the design	3.411120	3.411120
+passed	planted T4b: T1 column 2 contribution	1.429063	1.429063
+passed	planted T4b: T1 column 2 N	55	55
+passed	planted T4b: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.4111 (0.3520)	3.0
+passed	planted T5: T2/T4 hours 1980 by occupation equal the design	1.945997e+10	1.945997e+10
+passed	planted T5: T2/T4 hours 2013 by occupation equal the design	4.506765e+10	4.506765e+10
+passed	planted T5: C2 unbalanced occupation left out	60	60
+FAILED	planted T5: T5 growth equals the design	2.055659	2.026581
+passed	planted T5: T3 computer use equals the footnote-31 design	0.400825	0.400825
+FAILED	planted T5: T1 column 1 coefficient equals our own WLS on the design	-0.337224	-0.341685
+FAILED	planted T5: T1 column 1 contribution	-0.139372	-0.141216
+passed	planted T5: T1 column 1 N	59	59
+FAILED	planted T5: T1 column 2 coefficient equals our own WLS on the design	3.488259	3.411120
+FAILED	planted T5: T1 column 2 contribution	1.461380	1.429063
+passed	planted T5: T1 column 2 N	55	55
+passed	planted T5: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.4883 (0.3593)	3.0
+passed	planted T3: T2/T4 hours 1980 by occupation equal the design	1.945997e+10	1.945997e+10
+passed	planted T3: T2/T4 hours 2013 by occupation equal the design	4.506765e+10	4.506765e+10
+passed	planted T3: C2 unbalanced occupation left out	60	60
+passed	planted T3: T5 growth equals the design	2.026581	2.026581
+FAILED	planted T3: T3 computer use equals the footnote-31 design	0.410244	0.400825
+FAILED	planted T3: T1 column 1 coefficient equals our own WLS on the design	0.816557	-0.341685
+FAILED	planted T3: T1 column 1 contribution	0.345291	-0.141216
+FAILED	planted T3: T1 column 1 N	60	59
+FAILED	planted T3: T1 column 2 coefficient equals our own WLS on the design	1.760438	3.411120
+FAILED	planted T3: T1 column 2 contribution	0.754709	1.429063
+FAILED	planted T3: T1 column 2 N	56	55
+FAILED	planted T3: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	1.7604 (0.2976)	3.0
+passed	planted weight: T2/T4 hours 1980 by occupation equal the design	1.945997e+10	1.945997e+10
+passed	planted weight: T2/T4 hours 2013 by occupation equal the design	4.506765e+10	4.506765e+10
+passed	planted weight: C2 unbalanced occupation left out	60	60
+passed	planted weight: T5 growth equals the design	2.026581	2.026581
+passed	planted weight: T3 computer use equals the footnote-31 design	0.400825	0.400825
+FAILED	planted weight: T1 column 1 coefficient equals our own WLS on the design	0.232381	-0.341685
+FAILED	planted weight: T1 column 1 contribution	0.095978	-0.141216
+passed	planted weight: T1 column 1 N	59	59
+FAILED	planted weight: T1 column 2 coefficient equals our own WLS on the design	3.304125	3.411120
+FAILED	planted weight: T1 column 2 contribution	1.378511	1.429063
+passed	planted weight: T1 column 2 N	55	55
+passed	planted weight: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.3041 (0.3594)	3.0
+FAILED	planted T2: T2/T4 hours 1980 by occupation equal the design	9.358755e+06	1.945997e+10
+FAILED	planted T2: T2/T4 hours 2013 by occupation equal the design	2.167014e+07	4.506765e+10
+passed	planted T2: C2 unbalanced occupation left out	60	60
+FAILED	planted T2: T5 growth equals the design	2.025724	2.026581
+passed	planted T2: T3 computer use equals the footnote-31 design	0.400825	0.400825
+FAILED	planted T2: T1 column 1 coefficient equals our own WLS on the design	-0.341302	-0.341685
+FAILED	planted T2: T1 column 1 contribution	-0.141056	-0.141216
+passed	planted T2: T1 column 1 N	59	59
+FAILED	planted T2: T1 column 2 coefficient equals our own WLS on the design	3.410473	3.411120
+FAILED	planted T2: T1 column 2 contribution	1.428783	1.429063
+passed	planted T2: T1 column 2 N	55	55
+passed	planted T2: T1 column 2 coefficient near the true 3.0 (noise s.d. 0.4)	3.4105 (0.3520)	3.0
+passed	planted error caught: T4 ages 65 and over kept	checks failed	must fail
+passed	planted error caught: T4b District of Columbia kept	checks failed	must fail
+passed	planted error caught: T5 compound growth instead of log	checks failed	must fail
+passed	planted error caught: T3 no 1984 rebasing	checks failed	must fail
+passed	planted error caught: W weight by 2013 hours instead of 1980	checks failed	must fail
+passed	planted error caught: T2 weight by persons instead of hours	checks failed	must fail
+passed	T6 missing input stops	STOP: input missing: /var/folders/cv/d0tqsndn64l4t1nykrpx0h0	STOP: input missing
+passed	T7 printed 3.05 x .41 rounds to printed 1.25	1.2505	1.25
+passed	T7 printed .31 x .41 rounds to printed s.e. .13	0.1271	0.13
+passed	T7 printed 1.70 x .42 against printed .72 (inputs rounded)	0.714	0.72

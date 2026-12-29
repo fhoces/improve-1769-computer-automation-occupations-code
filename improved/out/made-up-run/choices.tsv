@@ -1,0 +1,15 @@
+id	choice	value	place in the paper
+C1	occupation system	occ1990dd (Dorn) stand-in	page 18: Meyer and Osborne codes, some further combined (not printed)
+C2	balanced panel	all four years: True	page 18
+C3	growth formula	log, 1980 to 2013	equation (6); Table 2 header
+C4	hours of an occupation	sum PERWT x UHRSWORK x weeks	Table 2: hours worked
+C5	weeks in 2013	interval means from 2000	footnote 28
+C6	sample	age 16-64, wage and salary, no unpaid family, no institutions, DC included: False	page 18
+C7	regression weight	hours, start	Table 2 note
+C8	computer use	rebased	page 19 and footnote 31
+C9	no 1984 CPS workers	occupation dropped	footnote 31 (not stated)
+C10	mean for the contribution	weighted by the regression weight: True	Table 2 (not stated)
+C11	standard errors col 2	ordinary WLS	Table 2 note
+C13	extra combining of occupations	None	page 18 (not printed)
+C14	1990 census sample	5 percent sample (the 1 percent sample is not offered free); 1990 enters only the balanced-panel rule	page 18: 1% samples
+C15	workforce in footnote 31	weighted employed respondents to the computer question with a civilian occupation code	footnote 31: total workforce (not defined)

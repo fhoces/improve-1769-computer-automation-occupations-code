@@ -1,0 +1,4 @@
+column	coef_U	se_U	coef_off	se_off	adj_r2	N	mean_U	contribution	se_contribution
+1	-0.341685	0.832377	nan	nan	-0.014545	59	0.413293	-0.141216	0.344016
+2	3.411120	0.351982	-2.147503	0.106809	0.882211	55	0.418943	1.429063	0.147460
+# weighted mean growth of hours, percent a year: 2.291668; occupations in the balanced panel: 60
