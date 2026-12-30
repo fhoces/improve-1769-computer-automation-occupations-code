@@ -46,3 +46,7 @@ The second command runs the pipeline on an inputs folder laid out as in `code/se
 
 ## 9. Files
 `improved/code/`: the pipeline, the settings file with every open choice, and the one command. `improved/test/`: the generator of made-up files, the tests, and their results. `improved/out/`: the choices and the checks of the run on made-up files (`made-up-run/` holds the results of that run). `improved/inputs/SOURCES.tsv`: the address and checksum of each crosswalk file.
+
+## Note of 29 December 2026: the 10 percent match rule
+
+On 29 December 2026 the project lead changed the census project's match rule: a re-run number matches when it is within 10 percent of the printed number and in the same direction. The condition that it also round to the printed digits was dropped, and a printed bound is compared as the printed number. The rules for a match stated in this file are those in force when it was written (within 4 percent, and in some cases rounding to the printed digits). Under the new rule the level of this study, 3 of 6, does not change.
