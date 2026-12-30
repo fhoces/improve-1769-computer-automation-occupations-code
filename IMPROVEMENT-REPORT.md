@@ -5,8 +5,8 @@
 | Study | How Computer Automation Affects Occupations: Technology, Jobs, and Skills |
 | Authors | James Bessen, 2016 |
 | Version used | Boston University School of Law, Law and Economics Working Paper 15-49, revised 16 January 2016, https://www.bu.edu/law/files/2016/01/NewTech-012020161.pdf |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 4 of 7: code written from the paper, every open choice a named switch, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 3 of 6: code written from the paper, every open choice a named switch, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 4.60 dollars at API list prices: 1.92 for the searches, the code and its checks and 2.68 for the second check and this repository |
